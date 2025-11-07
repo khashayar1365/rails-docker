@@ -1,0 +1,18 @@
+{
+    "name": "Rails Dev",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "web",
+    "workspaceFolder": "/workspace",
+    "forwardPorts": [3000],
+    "remoteUser": "dev",
+    "customizations": {
+        "vscode": {
+        "extensions": [
+            "ms-vscode-remote.remote-containers",
+            "Shopify.ruby-lsp",
+            "KoichiSasada.vscode-rdbg"
+        ]
+        }
+    },
+    "postCreateCommand": "bundle install"
+}

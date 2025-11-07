@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Rails Server (rdbg)",
+        "type": "rdbg",
+        "request": "launch",
+        "cwd": "${workspaceFolder}",
+        "command": "bundle",
+        "script": "exec rdbg --open --host 0.0.0.0 --port 12345 -n -- bin/rails server -b 0.0.0.0 -p 3000",
+        "useBundler": false
+      }
+    ]
+}
